@@ -1,0 +1,1284 @@
+{
+  "id": "672f29ef-e29c-448f-b8a5-2c0c3139fae4",
+  "prevId": "afaf2695-70d9-40a7-a34f-02a23666b931",
+  "version": "6",
+  "dialect": "postgresql",
+  "tables": {
+    "public.companydata": {
+      "name": "companydata",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "sector_id": {
+          "name": "sector_id",
+          "type": "varchar",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "cin": {
+          "name": "cin",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "start_date": {
+          "name": "start_date",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "end_date": {
+          "name": "end_date",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "name_of_the_company": {
+          "name": "name_of_the_company",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "year_of_incorporation": {
+          "name": "year_of_incorporation",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "website_of_company": {
+          "name": "website_of_company",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "email_of_contact_person": {
+          "name": "email_of_contact_person",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "name_of_contact_person": {
+          "name": "name_of_contact_person",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "reporting_boundary": {
+          "name": "reporting_boundary",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "description_of_main_activity": {
+          "name": "description_of_main_activity",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "percentage_of_contribution_of_exports_in_the_total_turnover_of_the_entity": {
+          "name": "percentage_of_contribution_of_exports_in_the_total_turnover_of_the_entity",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "total_energy_consumed_from_renewable_sources_current_year": {
+          "name": "total_energy_consumed_from_renewable_sources_current_year",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "total_energy_consumed_from_renewable_sources_previous_year": {
+          "name": "total_energy_consumed_from_renewable_sources_previous_year",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "total_energy_consumed_from_non_renewable_sources_current_year": {
+          "name": "total_energy_consumed_from_non_renewable_sources_current_year",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "total_energy_consumed_from_non_renewable_sources_previous_year": {
+          "name": "total_energy_consumed_from_non_renewable_sources_previous_year",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "has_the_entity_implemented_a_mechanism_for_zero_liquid_discharge": {
+          "name": "has_the_entity_implemented_a_mechanism_for_zero_liquid_discharge",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "does_the_entity_have_procedures_in_place_for_sustainable_sourcing": {
+          "name": "does_the_entity_have_procedures_in_place_for_sustainable_sourcing",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "unit_of_total_scope1_emissions": {
+          "name": "unit_of_total_scope1_emissions",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "total_scope1_emissions": {
+          "name": "total_scope1_emissions",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "unit_of_total_scope2_emissions": {
+          "name": "unit_of_total_scope2_emissions",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "total_scope2_emissions": {
+          "name": "total_scope2_emissions",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "unit_of_total_scope1_and_scope2_emissions_per_rupee_of_turnover": {
+          "name": "unit_of_total_scope1_and_scope2_emissions_per_rupee_of_turnover",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "total_scope1_and_scope2_emissions_per_rupee_of_turnover": {
+          "name": "total_scope1_and_scope2_emissions_per_rupee_of_turnover",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "total_volume_of_water_withdrawal_current_year": {
+          "name": "total_volume_of_water_withdrawal_current_year",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "total_volume_of_water_withdrawal_previous_year": {
+          "name": "total_volume_of_water_withdrawal_previous_year",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "total_volume_of_water_consumption_current_year": {
+          "name": "total_volume_of_water_consumption_current_year",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "total_volume_of_water_consumption_previous_year": {
+          "name": "total_volume_of_water_consumption_previous_year",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "water_intensity_per_rupee_of_turnover_current_year": {
+          "name": "water_intensity_per_rupee_of_turnover_current_year",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "water_intensity_per_rupee_of_turnover_previous_year": {
+          "name": "water_intensity_per_rupee_of_turnover_previous_year",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "total_number_of_board_of_directors": {
+          "name": "total_number_of_board_of_directors",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "number_of_female_board_of_directors": {
+          "name": "number_of_female_board_of_directors",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "percentage_of_female_board_of_directors": {
+          "name": "percentage_of_female_board_of_directors",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "total_number_of_key_management_personnel": {
+          "name": "total_number_of_key_management_personnel",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "number_of_female_key_management_personnel": {
+          "name": "number_of_female_key_management_personnel",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "percentage_of_key_management_personnel": {
+          "name": "percentage_of_key_management_personnel",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "are_the_premises_or_offices_of_the_entity_accessible_to_differently_abled_employees_and_workers": {
+          "name": "are_the_premises_or_offices_of_the_entity_accessible_to_differently_abled_employees_and_workers",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "does_the_entity_have_a_specified_committee_of_the_board_or_director_responsible_for_decision_making_on_sustainability_related_issues": {
+          "name": "does_the_entity_have_a_specified_committee_of_the_board_or_director_responsible_for_decision_making_on_sustainability_related_issues",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "details_of_specified_committee_of_the_board_or_director_responsible_for_decision_making_on_sustainability_related_issues_explanatory_text_block": {
+          "name": "details_of_specified_committee_of_the_board_or_director_responsible_for_decision_making_on_sustainability_related_issues_explanatory_text_block",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "percentage_of_r_and_d_current_year": {
+          "name": "percentage_of_r_and_d_current_year",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "percentage_of_r_and_d_previous_year": {
+          "name": "percentage_of_r_and_d_previous_year",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "percentage_of_capex_current_year": {
+          "name": "percentage_of_capex_current_year",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "percentage_of_capex_previous_year": {
+          "name": "percentage_of_capex_previous_year",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "safety_health_and_sustainability": {
+          "name": "safety_health_and_sustainability",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "safety_health_and_sustainability_sources": {
+          "name": "safety_health_and_sustainability_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "sustainability_committee": {
+          "name": "sustainability_committee",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "sustainability_committee_sources": {
+          "name": "sustainability_committee_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "occupational_safety_and_health_committee": {
+          "name": "occupational_safety_and_health_committee",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "prevention_of_sexual_harassment_committee": {
+          "name": "prevention_of_sexual_harassment_committee",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "prevention_of_sexual_harassment_committee_sources": {
+          "name": "prevention_of_sexual_harassment_committee_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "corporate_social_responsibility_committee": {
+          "name": "corporate_social_responsibility_committee",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "corporate_social_responsibility_committee_sources": {
+          "name": "corporate_social_responsibility_committee_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "audit_committee": {
+          "name": "audit_committee",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "audit_committee_sources": {
+          "name": "audit_committee_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "board_nomination_and_remuneration_committee": {
+          "name": "board_nomination_and_remuneration_committee",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "board_nomination_and_remuneration_committee_sources": {
+          "name": "board_nomination_and_remuneration_committee_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "esop_committee": {
+          "name": "esop_committee",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "esop_committee_sources": {
+          "name": "esop_committee_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "grievance_redressal_committee": {
+          "name": "grievance_redressal_committee",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "grievance_redressal_committee_sources": {
+          "name": "grievance_redressal_committee_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "stakeholder_relationship_committee": {
+          "name": "stakeholder_relationship_committee",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "stakeholder_relationship_committee_sources": {
+          "name": "stakeholder_relationship_committee_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "risk_management_committee": {
+          "name": "risk_management_committee",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "risk_management_committee_sources": {
+          "name": "risk_management_committee_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "foreign_exchange_committee": {
+          "name": "foreign_exchange_committee",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "foreign_exchange_committee_sources": {
+          "name": "foreign_exchange_committee_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "risk_governance_committee": {
+          "name": "risk_governance_committee",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "risk_governance_committee_sources": {
+          "name": "risk_governance_committee_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "banking_committee": {
+          "name": "banking_committee",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "banking_committee_sources": {
+          "name": "banking_committee_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "mergers_and_acquisitions_committee": {
+          "name": "mergers_and_acquisitions_committee",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "mergers_and_acquisitions_committee_sources": {
+          "name": "mergers_and_acquisitions_committee_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "finance_investment_committee": {
+          "name": "finance_investment_committee",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "finance_investment_committee_sources": {
+          "name": "finance_investment_committee_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "strategy_committee": {
+          "name": "strategy_committee",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "strategy_committee_sources": {
+          "name": "strategy_committee_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "cybersecurity_committee": {
+          "name": "cybersecurity_committee",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "cybersecurity_committee_sources": {
+          "name": "cybersecurity_committee_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "information_cyber_security_committee": {
+          "name": "information_cyber_security_committee",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "information_cyber_security_committee_sources": {
+          "name": "information_cyber_security_committee_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "share_transfer_committee": {
+          "name": "share_transfer_committee",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "share_transfer_committee_sources": {
+          "name": "share_transfer_committee_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "executive_committee": {
+          "name": "executive_committee",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "executive_committee_sources": {
+          "name": "executive_committee_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "internal_complaints_committee": {
+          "name": "internal_complaints_committee",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "internal_complaints_committee_sources": {
+          "name": "internal_complaints_committee_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "treasury_committee": {
+          "name": "treasury_committee",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "treasury_committee_sources": {
+          "name": "treasury_committee_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "envrionmental_policy": {
+          "name": "envrionmental_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "environmental_policy_sources": {
+          "name": "environmental_policy_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "climate_change_policy": {
+          "name": "climate_change_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "climate_change_policy_sources": {
+          "name": "climate_change_policy_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "sustainability_policy": {
+          "name": "sustainability_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "sustainability_policy_sources": {
+          "name": "sustainability_policy_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "energy_management_policy": {
+          "name": "energy_management_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "energy_management_policy_sources": {
+          "name": "energy_management_policy_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "biodiversity_policy": {
+          "name": "biodiversity_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "biodiversity_policy_sources": {
+          "name": "biodiversity_policy_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "sustainable_supply_chain_policy": {
+          "name": "sustainable_supply_chain_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "sustainable_supply_chain_policy_sources": {
+          "name": "sustainable_supply_chain_policy_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "green_procurement_policy": {
+          "name": "green_procurement_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "green_procurement_policy_sources": {
+          "name": "green_procurement_policy_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "waste_management_policy": {
+          "name": "waste_management_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "waste_management_policy_sources": {
+          "name": "waste_management_policy_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "business_responsibility_policy": {
+          "name": "business_responsibility_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "business_responsibility_policy_sources": {
+          "name": "business_responsibility_policy_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "csr_policy": {
+          "name": "csr_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "csr_policy_sources": {
+          "name": "csr_policy_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "occupational_health_and_safety_policy": {
+          "name": "occupational_health_and_safety_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "occupational_health_and_safety_policy_sources": {
+          "name": "occupational_health_and_safety_policy_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "sexual_harrassment_policy": {
+          "name": "sexual_harrassment_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "sexual_harrassment_policy_sources": {
+          "name": "sexual_harrassment_policy_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "policy_for_equal_employment_opportunities": {
+          "name": "policy_for_equal_employment_opportunities",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "policy_for_equal_employment_opportunities_sources": {
+          "name": "policy_for_equal_employment_opportunities_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "antislavery_and_human_trafficking_policy": {
+          "name": "antislavery_and_human_trafficking_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "sources_antislavery_and_human_trafficking_policy": {
+          "name": "sources_antislavery_and_human_trafficking_policy",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "policy_on_lgbtq_discrimination": {
+          "name": "policy_on_lgbtq_discrimination",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "policy_on_lgbtq_discrimination_sources": {
+          "name": "policy_on_lgbtq_discrimination_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "diversity_and_inclusion_policy": {
+          "name": "diversity_and_inclusion_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "diversity_and_inclusion_policy_sources": {
+          "name": "diversity_and_inclusion_policy_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "labour_practices_policy": {
+          "name": "labour_practices_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "labour_practices_policy_sources": {
+          "name": "labour_practices_policy_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "worker_privacy_policy": {
+          "name": "worker_privacy_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "worker_privacy_policy_sources": {
+          "name": "worker_privacy_policy_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "code_of_conduct": {
+          "name": "code_of_conduct",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "code_of_conduct_sources": {
+          "name": "code_of_conduct_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "code_of_conduct_for_board_members": {
+          "name": "code_of_conduct_for_board_members",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "code_of_conduct_for_board_members_sources": {
+          "name": "code_of_conduct_for_board_members_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "policy_on_related_party_transactions": {
+          "name": "policy_on_related_party_transactions",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "policy_on_related_party_transactions_sources": {
+          "name": "policy_on_related_party_transactions_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "risk_management_policy": {
+          "name": "risk_management_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "risk_management_policy_sources": {
+          "name": "risk_management_policy_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "dividend_distribution_policy": {
+          "name": "dividend_distribution_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "dividend_distribution_policy_sources": {
+          "name": "dividend_distribution_policy_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "capital_allocation_policy": {
+          "name": "capital_allocation_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "capital_allocation_policy_sources": {
+          "name": "capital_allocation_policy_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "whistleblower_policy": {
+          "name": "whistleblower_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "whistleblower_policy_sources": {
+          "name": "whistleblower_policy_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "supplier_code_of_conduct": {
+          "name": "supplier_code_of_conduct",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "supplier_code_of_conduct_sources": {
+          "name": "supplier_code_of_conduct_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "ethics_policy": {
+          "name": "ethics_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "ethics_policy_sources": {
+          "name": "ethics_policy_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "record_management_policy": {
+          "name": "record_management_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "record_management_policy_sources": {
+          "name": "record_management_policy_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "policy_for_determining_material_subsidiaries": {
+          "name": "policy_for_determining_material_subsidiaries",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "policy_for_determining_material_subsidiaries_sources": {
+          "name": "policy_for_determining_material_subsidiaries_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "data_protection_policy": {
+          "name": "data_protection_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "data_protection_policy_sources": {
+          "name": "data_protection_policy_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "it_security_policy": {
+          "name": "it_security_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "it_security_policy_sources": {
+          "name": "it_security_policy_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "policy_on_integrity_and_anti_corruption": {
+          "name": "policy_on_integrity_and_anti_corruption",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "policy_on_integrity_and_anti_corruption_sources": {
+          "name": "policy_on_integrity_and_anti_corruption_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "government_disclosure_policy": {
+          "name": "government_disclosure_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "government_disclosure_policy_sources": {
+          "name": "government_disclosure_policy_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "amended_disclosure_policy": {
+          "name": "amended_disclosure_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "amended_disclosure_policy_sources": {
+          "name": "amended_disclosure_policy_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "policy_on_director_appointment_and_board_diversity": {
+          "name": "policy_on_director_appointment_and_board_diversity",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "policy_on_director_appointment_and_board_diversity_sources": {
+          "name": "policy_on_director_appointment_and_board_diversity_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "policy_on_board_diversity": {
+          "name": "policy_on_board_diversity",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "policy_on_board_diversity_sources": {
+          "name": "policy_on_board_diversity_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "remuneration_policy": {
+          "name": "remuneration_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "sources_remuneration_policy": {
+          "name": "sources_remuneration_policy",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "recoupment_policy": {
+          "name": "recoupment_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "recoupment_policy_sources": {
+          "name": "recoupment_policy_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "fair_disclosure_policy_upsi": {
+          "name": "fair_disclosure_policy_upsi",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "fair_disclosure_policy_upsi_sources": {
+          "name": "fair_disclosure_policy_upsi_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "policy_for_preservation_of_documents": {
+          "name": "policy_for_preservation_of_documents",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "policy_for_preservation_of_documents_sources": {
+          "name": "policy_for_preservation_of_documents_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "archival_policy": {
+          "name": "archival_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "archival_policy_sources": {
+          "name": "archival_policy_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "quality_policy": {
+          "name": "quality_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "quality_policy_sources": {
+          "name": "quality_policy_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "investor_grivance_redressal_policy": {
+          "name": "investor_grivance_redressal_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "investor_grivance_redressal_policy_sources": {
+          "name": "investor_grivance_redressal_policy_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "policy_for_determination_of_materiality_of_events": {
+          "name": "policy_for_determination_of_materiality_of_events",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "policy_for_determination_of_materiality_of_events_sources": {
+          "name": "policy_for_determination_of_materiality_of_events_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "policy_for_determination_of_price_sensitive_information": {
+          "name": "policy_for_determination_of_price_sensitive_information",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "policy_for_determination_of_price_sensitive_information_sources": {
+          "name": "policy_for_determination_of_price_sensitive_information_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "code_on_prohibition_of_insider_trading": {
+          "name": "code_on_prohibition_of_insider_trading",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "code_on_prohibition_of_insider_trading_sources": {
+          "name": "code_on_prohibition_of_insider_trading_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "tax_policy": {
+          "name": "tax_policy",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "tax_policy_sources": {
+          "name": "tax_policy_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "policy_on_determination_of_materiality_of_disclosures": {
+          "name": "policy_on_determination_of_materiality_of_disclosures",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "policy_on_determination_of_materiality_of_disclosures_sources": {
+          "name": "policy_on_determination_of_materiality_of_disclosures_sources",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "companydata_sector_id_sector_id_fk": {
+          "name": "companydata_sector_id_sector_id_fk",
+          "tableFrom": "companydata",
+          "tableTo": "sector",
+          "columnsFrom": [
+            "sector_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "companydata_cin_unique": {
+          "name": "companydata_cin_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "cin"
+          ]
+        }
+      }
+    },
+    "public.sector": {
+      "name": "sector",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "varchar",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "name": {
+          "name": "name",
+          "type": "varchar",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "oss_industry_id": {
+          "name": "oss_industry_id",
+          "type": "varchar",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "sector_name_unique": {
+          "name": "sector_name_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "name"
+          ]
+        },
+        "sector_oss_industry_id_unique": {
+          "name": "sector_oss_industry_id_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "oss_industry_id"
+          ]
+        }
+      }
+    },
+    "public.session": {
+      "name": "session",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "user_id": {
+          "name": "user_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "expires_at": {
+          "name": "expires_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "session_user_id_user_id_fk": {
+          "name": "session_user_id_user_id_fk",
+          "tableFrom": "session",
+          "tableTo": "user",
+          "columnsFrom": [
+            "user_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {}
+    },
+    "public.user": {
+      "name": "user",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "email": {
+          "name": "email",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "hashed_password": {
+          "name": "hashed_password",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "name": {
+          "name": "name",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "user_email_unique": {
+          "name": "user_email_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "email"
+          ]
+        }
+      }
+    }
+  },
+  "enums": {},
+  "schemas": {},
+  "_meta": {
+    "columns": {},
+    "schemas": {},
+    "tables": {}
+  }
+}

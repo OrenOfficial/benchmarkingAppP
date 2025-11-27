@@ -1,0 +1,27 @@
+{
+  "version": "6",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1715770652470,
+      "tag": "0000_bored_agent_zero",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1715771249495,
+      "tag": "0001_wooden_overlord",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1722842359142,
+      "tag": "0002_amazing_firestar",
+      "breakpoints": true
+    }
+  ]
+}
